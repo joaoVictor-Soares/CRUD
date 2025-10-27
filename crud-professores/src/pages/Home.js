@@ -4,7 +4,7 @@ function Home(){
     return(
         <div className="home-container">
             <h2>Liste seus professores!</h2>
-            <p>Use o menu ao lado para navegar</p>
+            <p>Use o menu acima para navegar</p>
         </div>
     )
 }
