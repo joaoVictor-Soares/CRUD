@@ -104,7 +104,6 @@ function Registro({teacher, setTeacher}){
                     value={formation} 
                     onChange={(e) => setFormation(e.target.value)} 
                     required
-                    style={{ color: formation ? "#000" : "#888" }}
                     >
                         <option value="" disabled hidden>Escolha uma área de atuação:</option>
                         <option value="Matemática">Matemática</option>
