@@ -1,0 +1,21 @@
+.home-container {
+  background-color: #f5f7fa;
+  padding: 60px 40px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  color: #333;
+  max-width: 600px;
+  margin: 100px auto;
+}
+
+.home-container h2 {
+  font-size: 2rem;
+  color: #2563eb; /* Azul principal */
+  margin-bottom: 15px;
+}
+
+.home-container p {
+  font-size: 1.1rem;
+  color: #555;
+}

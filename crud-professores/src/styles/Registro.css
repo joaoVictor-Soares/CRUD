@@ -1,0 +1,61 @@
+.dados-container {
+  background-color: #f5f7fa;
+  padding: 40px;
+  max-width: 700px;
+  margin: 60px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  color: #333;
+}
+
+.dados-container h2 {
+  color: #2563eb;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.dados-container h3 {
+  color: #2563eb;
+  margin: 25px 0 10px;
+  font-size: 1.2rem;
+}
+
+.dados-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.dados-container input,
+.dados-container select {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.dados-container input:focus,
+.dados-container select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.dados-container button {
+  margin-top: 30px;
+  padding: 12px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dados-container button:hover {
+  background-color: #1e4fd1;
+}

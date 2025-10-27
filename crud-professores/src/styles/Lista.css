@@ -1,0 +1,84 @@
+.lista-container {
+  background-color: #f5f7fa;
+  padding: 40px;
+  max-width: 900px;
+  margin: 60px auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  color: #333;
+}
+
+.lista-container h2 {
+  color: #2563eb;
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+}
+
+.lista-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.lista-container li {
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.lista-container span {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin-right: 20px;
+}
+
+.lista-container h3 {
+  color: #2563eb;
+  font-size: 1.1rem;
+  margin: 20px 0 10px;
+}
+
+.lista-container input,
+.lista-container select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 10px;
+  transition: border-color 0.3s ease;
+}
+
+.lista-container input:focus,
+.lista-container select:focus {
+  border-color: #2563eb;
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.lista-container button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  margin-right: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: background-color 0.3s ease;
+}
+
+.lista-container button:hover {
+  background-color: #1e4fd1;
+}
+
+.lista-container p {
+  text-align: center;
+  color: #555;
+  font-size: 1rem;
+}
